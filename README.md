@@ -12,18 +12,20 @@
 <img src="https://media.giphy.com/media/QvpqTCiEcwtvx6wwJK/giphy.gif" width="250" height="200" frameBorder="0" class="giphy-embed" allowFullScreen>
 </p>
 
-## 📊 Data Scientist / ML Engineer
+## 📊 Data Scientist / ML / AI Engineer
 
 ## 🚀 About me
 I like turning raw data into clear insights, and ideas into working ML solutions.
 
-⚙️:
-- I analyze data, find patterns, and turn them into practical solutions.
-- I apply machine learning where it actually adds value.
-- I build models with an eye not only on quality, but on real-world applicability.
-- I put together end-to-end pipelines: from data to production.
-- I automate processes so everything runs reliably without manual supervision.
-- I set up monitoring so models don't "die" in production.
+⚙️ Experience developing solutions in:
+- **Machine Learning** — model development, training and evaluation
+- **Computer Vision** — image classification and segmentation
+- **LLM** — solutions built on top of language models
+- **Voice** — speech recognition and synthesis
+- **Automation** of workflows and processes
+- **Deployment** and **testing**
+- **Monitoring** and **logging**
+- Working with **databases** and **servers**
 
 💡:
 
@@ -33,30 +35,19 @@ I'm learning and exploring ML, MLOps, and building scalable solutions that deliv
 
 ## 🛠 Tools
 
-<table>
-  <tr>
-    <td><img src="assets/python.svg" width="100"/></td>
-    <td><img src="assets/jupyter.svg" width="100"/></td>
-    <td><img src="assets/pandas.svg" width="100"/></td>
-    <td><img src="assets/numpy.svg" width="100"/></td>
-    <td><img src="assets/matplotlib.svg" width="100"/></td>
-    <td><img src="assets/scikitlearn.svg" width="100"/></td>
-    <td align="center">
-      <img src="assets/feature-engine.png" width="100"/><br/>
-      Feature Engine
-    </td>
-  </tr>
-  <tr>
-    <td><img src="assets/sql.svg" width="90"/></td>
-    <td><img src="assets/mysql.svg" width="90"/></td>
-    <td><img src="assets/docker.svg" width="90"/></td>
-    <td><img src="assets/circleci.svg" width="90"/></td>
-    <td><img src="assets/railway.png" width="90"/></td>
-    <td><img src="assets/restapi.svg" width="90"/></td>
-    <td><img src="assets/github.svg" width="90"/></td>
-    <td><img src="assets/render.svg" width="90"/></td>
-  </tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,fastapi,postgres,mysql,docker,git,github,linux,nginx&perline=6" /><br/>
+  <img src="assets/pandas.svg" width="48"/>
+  <img src="assets/numpy.svg" width="48"/>
+  <img src="assets/matplotlib.svg" width="48"/>
+  <img src="assets/jupyter.svg" width="48"/>
+  <img src="assets/feature-engine.png" width="48" title="Feature Engine"/>
+  <img src="assets/sql.svg" width="48"/>
+  <img src="assets/circleci.svg" width="48"/>
+  <img src="assets/railway.png" width="48"/>
+  <img src="assets/restapi.svg" width="48"/>
+  <img src="assets/render.svg" width="48"/>
+</p>
 
 <p>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=20B2AA&height=90&section=footer"/>
